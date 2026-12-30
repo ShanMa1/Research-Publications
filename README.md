@@ -12,8 +12,11 @@ Changsha 410083, China
 
 ## Contents
 
+## Contents
+
 1. [Only Gaussian Wave Packets Remain Nodeless in a Harmonic Oscillator](#paper-1)
 
+2. [A Dynamical Nodal Theorem for the Quantum Harmonic Oscillator](#paper-2)
 ---
 
 <a id="paper-1"></a>
@@ -124,7 +127,121 @@ https://doi.org/10.5281/zenodo.25601837
 </details>
 
 ---
+<a id="paper-2"></a>
 
+## 2. A Dynamical Nodal Theorem for the Quantum Harmonic Oscillator
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25796304.svg)](https://doi.org/10.5281/zenodo.25796304)
+![Status](https://img.shields.io/badge/Status-Preprint-orange)
+![Field](https://img.shields.io/badge/Field-Quantum_Physics-blue)
+![Year](https://img.shields.io/badge/Year-2026-green)
+
+**Author:** Shan Ma  
+**Affiliation:** School of Automation, Central South University, China  
+**Year:** 2026  
+**Repository:** Zenodo  
+**DOI:** [10.5281/zenodo.25796304](https://doi.org/10.5281/zenodo.25796304)
+
+### Abstract
+
+The $n$th energy eigenstate of the one-dimensional harmonic
+oscillator has $n$ distinct real nodes. We prove a converse
+for pure states of finite mean energy. The wave function has
+exactly $n$ distinct real zeros at every time if and only if
+the state is a displaced squeezed number state of order $n$,
+up to a phase. It suffices to impose this condition over any
+half-open interval spanning half an oscillation period.
+For a finite superposition of two or more energy eigenstates,
+a polynomial resultant shows that only finitely many positions
+can be nodes. The nodal count exceeds its minimum at a nonempty
+finite set of times per period. In the general case, a constant
+finite nodal count allows all nodes to be followed continuously,
+with a fixed probability on either side of each node. Their
+positions are therefore uniformly bounded, and the stellar
+representation reduces the problem to finite superpositions.
+
+### Key Contributions
+
+- **A dynamical nodal theorem**  
+  Establishes a converse to the classical nodal property
+  of harmonic oscillator energy eigenstates for pure states
+  of finite mean energy.
+
+- **Characterization of displaced squeezed number states**  
+  Proves that a constant number of distinct real nodes
+  throughout the evolution uniquely characterizes displaced
+  squeezed number states of the corresponding order,
+  up to a global phase.
+
+- **Half-period characterization**  
+  Shows that observing the nodal count over any half-open
+  interval spanning half an oscillation period is sufficient
+  for the classification.
+
+- **Connection between nodal count and stellar rank**  
+  Demonstrates that a constant finite nodal count determines
+  both the underlying number state and the stellar rank,
+  without requiring the positions or multiplicities of nodes.
+
+- **Continuous nodal trajectories**  
+  Establishes the continuity and uniform boundedness of
+  nodal trajectories under the constant finite nodal count
+  condition.
+
+- **Extension of the Gaussian characterization**  
+  Generalizes the previous characterization of Gaussian
+  states from the nodeless case ($n=0$) to arbitrary
+  nonnegative integers $n$.
+
+### Keywords
+
+`Quantum Harmonic Oscillator`
+`Quantum Mechanics`
+`Quantum Optics`
+`Nodal Theorem`
+`Displaced Squeezed Number States`
+`Stellar Rank`
+`Wave Function Zeros`
+`Quadrature Distributions`
+`Quantum Non-Gaussianity`
+`Hermite Polynomials`
+
+### Related Research
+
+This work extends the results of the following preprint
+from the nodeless case to arbitrary constant finite
+nodal counts:
+
+- [Only Gaussian Wave Packets Remain Nodeless in a Harmonic Oscillator](https://doi.org/10.5281/zenodo.25601837)
+
+### Access the Preprint
+
+[![Read Preprint](https://img.shields.io/badge/Read-Preprint-blue)](https://doi.org/10.5281/zenodo.25796304)
+
+### Citation
+
+Ma, S. (2026). *A Dynamical Nodal Theorem for the
+Quantum Harmonic Oscillator*. Zenodo.
+https://doi.org/10.5281/zenodo.25796304
+
+<details>
+<summary><strong>BibTeX Citation</strong></summary>
+
+```bibtex
+@misc{Ma2026Dynamical,
+  author    = {Ma, Shan},
+  title     = {{A Dynamical Nodal Theorem for the Quantum Harmonic Oscillator}},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25796304},
+  url       = {https://doi.org/10.5281/zenodo.25796304},
+  note      = {Preprint}
+}
+```
+
+</details>
+
+---
 ## Academic Exchange and Collaboration
 
 Comments, constructive feedback, and academic collaborations
