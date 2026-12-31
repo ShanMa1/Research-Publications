@@ -12,8 +12,6 @@ Changsha 410083, China
 
 ## Contents
 
-## Contents
-
 1. [Only Gaussian Wave Packets Remain Nodeless in a Harmonic Oscillator](#paper-1)
 
 2. [A Dynamical Nodal Theorem for the Quantum Harmonic Oscillator](#paper-2)
