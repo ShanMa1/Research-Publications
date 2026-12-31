@@ -95,13 +95,6 @@ recovers the Bargmann function.
 *Complex Zeros of the Wave Function*,
 Physical Review Letters **137**, 240202 (2026).
 
-### Access the Preprint
-
-| Resource | Link |
-|----------|------|
-| DOI | [10.5281/zenodo.25601837](https://doi.org/10.5281/zenodo.25601837) |
-| Zenodo | [View and Download the Preprint](https://zenodo.org/records/25601838) |
-
 ### Citation
 
 Ma, S. (2026). *Only Gaussian Wave Packets Remain Nodeless
@@ -243,7 +236,7 @@ https://doi.org/10.5281/zenodo.25796304
 ## Academic Exchange and Collaboration
 
 Comments, constructive feedback, and academic collaborations
-are welcome.
+are welcome. Email: shanma.adfa@gmail.com
 
 If you find any of these works relevant to your research,
 please consider citing the corresponding paper.
