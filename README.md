@@ -10,16 +10,18 @@ School of Automation
 Central South University  
 Changsha 410083, China
 
-## Contents
+## Preprints
 
 1. [Only Gaussian Wave Packets Remain Nodeless in a Harmonic Oscillator](#paper-1)
 
 2. [A Dynamical Nodal Theorem for the Quantum Harmonic Oscillator](#paper-2)
 ---
 
+
+## Details
 <a id="paper-1"></a>
 
-## 1. Only Gaussian Wave Packets Remain Nodeless in a Harmonic Oscillator
+### 1. Only Gaussian Wave Packets Remain Nodeless in a Harmonic Oscillator
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25601837.svg)](https://doi.org/10.5281/zenodo.25601837)
 ![Status](https://img.shields.io/badge/Status-Preprint-orange)
@@ -32,7 +34,7 @@ Changsha 410083, China
 **Repository:** Zenodo  
 **DOI:** [10.5281/zenodo.25601837](https://doi.org/10.5281/zenodo.25601837)
 
-### Abstract
+#### Abstract
 
 A pure state of a one-dimensional harmonic oscillator with finite
 mean energy is Gaussian if and only if its wave function has no
@@ -47,7 +49,7 @@ large |x| over one period of backward evolution equals the stellar
 rank. The proof uses a scaling limit of the Hermite expansion that
 recovers the Bargmann function.
 
-### Key Contributions
+#### Key Contributions
 
 - **Characterization of Gaussian states**  
   Establishes a necessary and sufficient condition for Gaussianity
@@ -72,7 +74,7 @@ recovers the Bargmann function.
   wave function and the stellar rank through a scaling limit
   that recovers the Bargmann function.
 
-### Keywords
+#### Keywords
 
 `Quantum Physics`
 `Quantum Optics`
@@ -85,7 +87,7 @@ recovers the Bargmann function.
 `Bargmann Function`
 `Winding Number`
 
-### Related References
+#### Related References
 
 [1] C. Wassner, J. Davis, S. Cerf, U. Chabaud, and F. Arzani.
 *Detecting Quantum Non-Gaussianity with a Single Quadrature*,
@@ -95,7 +97,7 @@ recovers the Bargmann function.
 *Complex Zeros of the Wave Function*,
 Physical Review Letters **137**, 240202 (2026).
 
-### Citation
+#### Citation
 
 Ma, S. (2026). *Only Gaussian Wave Packets Remain Nodeless
 in a Harmonic Oscillator*. Zenodo.
@@ -120,7 +122,7 @@ https://doi.org/10.5281/zenodo.25601837
 ---
 <a id="paper-2"></a>
 
-## 2. A Dynamical Nodal Theorem for the Quantum Harmonic Oscillator
+### 2. A Dynamical Nodal Theorem for the Quantum Harmonic Oscillator
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25796304.svg)](https://doi.org/10.5281/zenodo.25796304)
 ![Status](https://img.shields.io/badge/Status-Preprint-orange)
@@ -133,7 +135,7 @@ https://doi.org/10.5281/zenodo.25601837
 **Repository:** Zenodo  
 **DOI:** [10.5281/zenodo.25796304](https://doi.org/10.5281/zenodo.25796304)
 
-### Abstract
+#### Abstract
 
 The $n$th energy eigenstate of the one-dimensional harmonic
 oscillator has $n$ distinct real nodes. We prove a converse
@@ -151,7 +153,7 @@ with a fixed probability on either side of each node. Their
 positions are therefore uniformly bounded, and the stellar
 representation reduces the problem to finite superpositions.
 
-### Key Contributions
+#### Key Contributions
 
 - **A dynamical nodal theorem**  
   Establishes a converse to the classical nodal property
@@ -184,7 +186,7 @@ representation reduces the problem to finite superpositions.
   states from the nodeless case ($n=0$) to arbitrary
   nonnegative integers $n$.
 
-### Keywords
+#### Keywords
 
 `Quantum Harmonic Oscillator`
 `Quantum Mechanics`
@@ -197,7 +199,7 @@ representation reduces the problem to finite superpositions.
 `Quantum Non-Gaussianity`
 `Hermite Polynomials`
 
-### Related Research
+#### Related Research
 
 This work extends the results of the following preprint
 from the nodeless case to arbitrary constant finite
@@ -205,7 +207,7 @@ nodal counts:
 
 - [Only Gaussian Wave Packets Remain Nodeless in a Harmonic Oscillator](https://doi.org/10.5281/zenodo.25601837)
 
-### Citation
+#### Citation
 
 Ma, S. (2026). *A Dynamical Nodal Theorem for the
 Quantum Harmonic Oscillator*. Zenodo.
