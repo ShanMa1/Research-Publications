@@ -235,7 +235,6 @@ https://doi.org/10.5281/zenodo.25796304
 
 Comments, constructive feedback, and academic collaborations are welcome.
 Email: `shanma.adfa@gmail.com`
-[![Email](https://img.shields.io/badge/Email-shanma.adfa%40gmail.com-blue?logo=gmail&logoColor=white)](mailto:shanma.adfa@gmail.com)
 
 If you find any of these works relevant to your research,
 please consider citing the corresponding paper.
