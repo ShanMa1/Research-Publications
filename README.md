@@ -205,10 +205,6 @@ nodal counts:
 
 - [Only Gaussian Wave Packets Remain Nodeless in a Harmonic Oscillator](https://doi.org/10.5281/zenodo.25601837)
 
-### Access the Preprint
-
-[![Read Preprint](https://img.shields.io/badge/Read-Preprint-blue)](https://doi.org/10.5281/zenodo.25796304)
-
 ### Citation
 
 Ma, S. (2026). *A Dynamical Nodal Theorem for the
