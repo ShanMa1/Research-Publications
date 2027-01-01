@@ -311,10 +311,6 @@ by such a state.
 `Schrödinger Evolution`
 `Mathematical Physics`
 
-### Access the Preprint
-
-[![Read Preprint](https://img.shields.io/badge/Read-Preprint-blue)](https://doi.org/10.5281/zenodo.25860631)
-
 ### Citation
 
 Ma, S. (2027). *Two Entangled Free Particles Have
