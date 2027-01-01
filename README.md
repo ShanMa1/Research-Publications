@@ -15,6 +15,9 @@ Changsha 410083, China
 1. [Only Gaussian Wave Packets Remain Nodeless in a Harmonic Oscillator](#paper-1)
 
 2. [A Dynamical Nodal Theorem for the Quantum Harmonic Oscillator](#paper-2)
+
+3. [Two Entangled Free Particles Have Statistically Dependent Positions at Almost Every Time](#paper-3)
+
 ---
 
 
@@ -224,6 +227,141 @@ https://doi.org/10.5281/zenodo.25796304
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.25796304},
   url       = {https://doi.org/10.5281/zenodo.25796304},
+  note      = {Preprint}
+}
+```
+
+</details>
+
+---
+
+<a id="paper-3"></a>
+
+## 3. Two Entangled Free Particles Have Statistically Dependent Positions at Almost Every Time
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25860631.svg)](https://doi.org/10.5281/zenodo.25860631)
+![Status](https://img.shields.io/badge/Status-Preprint-orange)
+![Field](https://img.shields.io/badge/Field-Quantum_Physics-blue)
+![Year](https://img.shields.io/badge/Year-2027-green)
+
+**Author:** Shan Ma  
+**Affiliation:** School of Automation, Central South University, China  
+**Year:** 2027  
+**Repository:** Zenodo  
+**DOI:** [10.5281/zenodo.25860631](https://doi.org/10.5281/zenodo.25860631)
+
+### Abstract
+
+We consider two distinguishable particles moving freely on a
+line. For any entangled pure state of finite mean energy, the
+positions are statistically independent only on a set of times
+of Lebesgue measure zero. Yet there are pure states with
+arbitrarily large entanglement for which every joint position
+moment factorises into marginal moments at every time.
+For entangled pure Gaussian states, the set of times of
+independence consists of exactly one or two points. Every
+one- or two-point subset of $\mathbb{R}$ can be realised
+by such a state.
+
+### Key Contributions
+
+- **Statistical dependence at almost every time**  
+  Proves that for any entangled pure state of two
+  distinguishable free particles on a line with finite mean
+  energy, their positions are statistically dependent at
+  almost every time.
+
+- **A dynamical characterization of entanglement**  
+  Establishes that statistical independence of the particle
+  positions on a set of times of positive Lebesgue measure
+  implies that the underlying pure state is a product state.
+
+- **Limitations of moment-based detection**  
+  Demonstrates that statistical dependence can remain
+  undetected even when all joint position moments of every
+  order are available at every time.
+
+- **Arbitrarily large entanglement with factorised moments**  
+  Establishes the existence of pure states with arbitrarily
+  large entanglement whose joint position moments factorise
+  into marginal moments throughout the entire free evolution.
+
+- **Complete classification for Gaussian states**  
+  Proves that for entangled pure Gaussian states, statistical
+  independence occurs at exactly one or two distinct times,
+  determined by the momentum covariance.
+
+- **Realisability of independence times**  
+  Shows that every prescribed one- or two-point subset
+  of the real line can be realised as the complete set of
+  independence times for an entangled pure Gaussian state.
+
+### Main Mathematical Result
+
+Let $E_\psi$ denote the set of times at which the positions
+of the two particles are statistically independent.
+
+For a pure state of finite mean energy, exactly one of the
+following holds:
+
+- If $\psi$ is a product state, then
+  $E_\psi = \mathbb{R}$.
+
+- If $\psi$ is entangled, then
+  $\lambda(E_\psi) = 0$,
+  where $\lambda$ denotes Lebesgue measure.
+
+Remarkably, there exist arbitrarily highly entangled
+pure states satisfying
+
+$$
+\langle X_t^m Y_t^n \rangle
+=
+\langle X_t^m \rangle
+\langle Y_t^n \rangle
+$$
+
+for all nonnegative integers $m,n$ and all real times $t$,
+despite the statistical dependence of the particle positions
+at almost every time.
+
+### Keywords
+
+`Quantum Entanglement`
+`Quantum Mechanics`
+`Quantum Information`
+`Continuous-Variable Quantum Systems`
+`Statistical Dependence`
+`Statistical Independence`
+`Free Particle Dynamics`
+`Gaussian States`
+`Quantum Moments`
+`Moment Problem`
+`Schrödinger Evolution`
+`Mathematical Physics`
+
+### Access the Preprint
+
+[![Read Preprint](https://img.shields.io/badge/Read-Preprint-blue)](https://doi.org/10.5281/zenodo.25860631)
+
+### Citation
+
+Ma, S. (2027). *Two Entangled Free Particles Have
+Statistically Dependent Positions at Almost Every Time*.
+Zenodo.
+https://doi.org/10.5281/zenodo.25860631
+
+<details>
+<summary><strong>BibTeX Citation</strong></summary>
+
+```bibtex
+@misc{Ma2027Entangled,
+  author    = {Ma, Shan},
+  title     = {{Two Entangled Free Particles Have Statistically Dependent Positions at Almost Every Time}},
+  year      = {2027},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25860631},
+  url       = {https://doi.org/10.5281/zenodo.25860631},
   note      = {Preprint}
 }
 ```
