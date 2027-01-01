@@ -296,35 +296,6 @@ by such a state.
   of the real line can be realised as the complete set of
   independence times for an entangled pure Gaussian state.
 
-### Main Mathematical Result
-
-Let $E_\psi$ denote the set of times at which the positions
-of the two particles are statistically independent.
-
-For a pure state of finite mean energy, exactly one of the
-following holds:
-
-- If $\psi$ is a product state, then
-  $E_\psi = \mathbb{R}$.
-
-- If $\psi$ is entangled, then
-  $\lambda(E_\psi) = 0$,
-  where $\lambda$ denotes Lebesgue measure.
-
-Remarkably, there exist arbitrarily highly entangled
-pure states satisfying
-
-$$
-\langle X_t^m Y_t^n \rangle
-=
-\langle X_t^m \rangle
-\langle Y_t^n \rangle
-$$
-
-for all nonnegative integers $m,n$ and all real times $t$,
-despite the statistical dependence of the particle positions
-at almost every time.
-
 ### Keywords
 
 `Quantum Entanglement`
